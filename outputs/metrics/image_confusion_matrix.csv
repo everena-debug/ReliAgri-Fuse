@@ -1,0 +1,5 @@
+,pred_bacterial_blight,pred_curl_virus,pred_fussarium_wilt,pred_healthy
+true_bacterial_blight,68,0,0,0
+true_curl_virus,0,50,0,0
+true_fussarium_wilt,0,0,63,0
+true_healthy,0,0,0,77

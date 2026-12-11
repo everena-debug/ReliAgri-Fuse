@@ -1,0 +1,89 @@
+{
+  "alpha": 0.005,
+  "priors": {
+    "image": 0.5020289469587434,
+    "soil": 0.49465,
+    "climate": 0.421864606277914
+  },
+  "test_count_distribution": {
+    "0": 4050,
+    "1": 9143,
+    "2": 5945,
+    "3": 862
+  },
+  "attribution_all_test": {
+    "single_adverse": 9143,
+    "hits": 9131
+  },
+  "image_validation_calibration_n": 220,
+  "r1_5": {
+    "binary_rule": {
+      "TP": 15748,
+      "FP": 549,
+      "FN": 202,
+      "TN": 3501,
+      "sensitivity": 0.9873354231974921,
+      "specificity": 0.8644444444444445,
+      "false_alert_rate": 0.13555555555555557,
+      "alert_rate": 0.81485,
+      "cost": 0.07795,
+      "auroc": 0.9258899338209682,
+      "brier": 0.03755,
+      "ece": 0.03755000000000003
+    },
+    "max_pooling_at_1/6": {
+      "TP": 15884,
+      "FP": 1096,
+      "FN": 66,
+      "TN": 2954,
+      "sensitivity": 0.9958620689655172,
+      "specificity": 0.7293827160493828,
+      "false_alert_rate": 0.2706172839506173,
+      "alert_rate": 0.849,
+      "cost": 0.0713
+    }
+  },
+  "r2_2_validation_thresholds": {
+    "prior_only": 0.5,
+    "equal_prior": 0.09,
+    "max_prior": 0.23,
+    "noisy_or_prior": 0.25,
+    "rd_nor": 0.25,
+    "max_gate": 0.24000000000000002,
+    "stack_mask": 0.18000000000000002,
+    "stack_mask_gate": 0.19
+  },
+  "r2_6": {
+    "cutoffs": [
+      74.0,
+      41.0
+    ],
+    "qwk_chi": 0.9207532045446696,
+    "qwk_ungated_sum_same_cutoffs": 0.921125466334382,
+    "qwk_chi_climate_noise": 0.8635543297574434,
+    "qwk_sum_climate_noise": 0.867985658671887,
+    "qwk_chi_image_brightness3": 0.9205587688793573,
+    "qwk_sum_image_brightness3": 0.9210806135226404,
+    "qwk_chi_image_gaussian_noise3": 0.7462127666096023,
+    "qwk_sum_image_gaussian_noise3": 0.7312444888660945,
+    "qwk_chi_soil_noise": 0.6531770710532494,
+    "qwk_sum_soil_noise": 0.6322385987488628,
+    "expected_vs_observed_count_0.5_0.5": [
+      1.2807219946922364,
+      1.1915
+    ],
+    "expected_vs_observed_count_0.2_0.2": [
+      0.6789458407785729,
+      0.5844
+    ],
+    "expected_vs_observed_count_0.05_0.1": [
+      0.42834899175621177,
+      0.33155
+    ],
+    "inflation_k3_calibration_fixed": {
+      "mean_shift": 0.6448259533967016,
+      "max_abs_shift": 8.111040984069852,
+      "share_category_changed": 0.048
+    }
+  }
+}

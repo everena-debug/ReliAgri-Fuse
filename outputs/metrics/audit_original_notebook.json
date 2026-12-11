@@ -1,0 +1,21 @@
+{
+  "soil_legacy": {
+    "train_n": 1539,
+    "val_n": 331,
+    "test_n": 330,
+    "holdout440_n": 440,
+    "holdout440_in_train": 92,
+    "holdout440_in_val": 18,
+    "holdout440_in_test": 330,
+    "scaler_fitted_on": "all 2200 records (before splitting) in the original notebook"
+  },
+  "image_legacy": {
+    "n_images": 1710,
+    "exact_duplicate_files": 119,
+    "near_duplicate_pairs": 1451,
+    "near_duplicate_pairs_with_different_labels": 2,
+    "images_in_duplicate_groups": 1388,
+    "legacy_test_images_with_near_duplicate_in_train": 173,
+    "legacy_test_fraction_leaked": 0.6731517509727627
+  }
+}

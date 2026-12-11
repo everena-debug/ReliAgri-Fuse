@@ -1,0 +1,94 @@
+{
+  "SEED": 42,
+  "FAST": false,
+  "OUT": "/kaggle/working/reliagri_outputs",
+  "IMAGE_ROOT": "/kaggle/input/datasets/seroshkarim/cotton-leaf-disease-dataset/cotton",
+  "SOIL_CSV": "/kaggle/input/datasets/atharvaingle/crop-recommendation-dataset/Crop_recommendation.csv",
+  "WEATHER_CSV": "/kaggle/input/datasets/nelgiriyewithana/global-weather-repository/GlobalWeatherRepository.csv",
+  "EXTERNAL_IMAGE_ROOTS": [],
+  "EXTERNAL_EXCLUDE_KEYWORDS": [
+    "aug"
+  ],
+  "IMG_SIZE": 384,
+  "BATCH": 32,
+  "EPOCHS": 25,
+  "PATIENCE": 6,
+  "LR": 0.0002,
+  "WD": 0.0001,
+  "LABEL_SMOOTHING": 0.1,
+  "MAIN_ARCH": "efficientnet_v2_s",
+  "N_SEEDS_MAIN": 3,
+  "N_REPEATS": 5,
+  "BASELINES": [
+    "efficientnet_b3",
+    "resnet50",
+    "densenet121",
+    "convnext_tiny",
+    "mobilenet_v3_large"
+  ],
+  "DUP_HAMMING": 6,
+  "VAL_IMAGE_CORRUPTION": [
+    "gaussian_blur",
+    3
+  ],
+  "TEST_IMAGE_CORRUPTIONS": [
+    [
+      "gaussian_noise",
+      3
+    ],
+    [
+      "brightness",
+      3
+    ]
+  ],
+  "SOIL_FEATURES": [
+    "N",
+    "P",
+    "K",
+    "temperature",
+    "humidity",
+    "ph",
+    "rainfall"
+  ],
+  "SOIL_REPEATS": 5,
+  "TABNET_SEEDS": 3,
+  "CLIM_FEATURES": [
+    "temperature_celsius",
+    "humidity",
+    "precip_mm",
+    "pressure_mb",
+    "wind_kph",
+    "cloud",
+    "uv_index",
+    "visibility_km",
+    "gust_kph",
+    "air_quality_PM2.5",
+    "air_quality_PM10"
+  ],
+  "CLIM_LOG1P": [
+    "precip_mm",
+    "air_quality_PM2.5",
+    "air_quality_PM10"
+  ],
+  "WINDOW_L": 7,
+  "HORIZON_H": 3,
+  "GAP_DAYS": 7,
+  "LATENT": 16,
+  "CLIM_EPOCHS": 40,
+  "CLIM_PATIENCE": 5,
+  "CLIM_BATCH": 256,
+  "STRESS": {
+    "heat_c": 35.0,
+    "cold_c": 12.0,
+    "heavy_precip_mm": 10.0
+  },
+  "IG_WINDOWS": 512,
+  "IG_STEPS": 64,
+  "N_SCENARIOS": 20000,
+  "PREVALENCE": {
+    "image": 0.5,
+    "soil": 0.5,
+    "climate": null
+  },
+  "N_BOOT": 1000
+}

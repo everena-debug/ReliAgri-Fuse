@@ -1,0 +1,175 @@
+{
+  "temperature": 0.03765748387599409,
+  "raw": {
+    "n": 258,
+    "n_correct": 258,
+    "accuracy": 1.0,
+    "balanced_accuracy": 1.0,
+    "macro_precision": 1.0,
+    "macro_recall": 1.0,
+    "macro_f1": 1.0,
+    "weighted_precision": 1.0,
+    "weighted_recall": 1.0,
+    "weighted_f1": 1.0,
+    "ece": 0.06954082690507896,
+    "brier": 0.00664452617512332,
+    "nll": 0.07213828053492709,
+    "accuracy_wilson_lo": 0.9853290655432931,
+    "accuracy_wilson_hi": 1.0,
+    "macro_auc_ovr": 1.0,
+    "per_class": {
+      "bacterial_blight": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "support": 68,
+        "recall_wilson": [
+          0.9465286626814852,
+          1.0
+        ]
+      },
+      "curl_virus": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "support": 50,
+        "recall_wilson": [
+          0.9286523998213857,
+          0.9999999999999999
+        ]
+      },
+      "fussarium_wilt": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "support": 63,
+        "recall_wilson": [
+          0.9425287995566037,
+          1.0
+        ]
+      },
+      "healthy": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "support": 77,
+        "recall_wilson": [
+          0.952481574003549,
+          1.0
+        ]
+      }
+    },
+    "confusion_matrix": [
+      [
+        68,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        50,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        63,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        77
+      ]
+    ]
+  },
+  "calibrated": {
+    "n": 258,
+    "n_correct": 258,
+    "accuracy": 1.0,
+    "balanced_accuracy": 1.0,
+    "macro_precision": 1.0,
+    "macro_recall": 1.0,
+    "macro_f1": 1.0,
+    "weighted_precision": 1.0,
+    "weighted_recall": 1.0,
+    "weighted_f1": 1.0,
+    "ece": 0.0,
+    "brier": 1.9598458703235092e-61,
+    "nll": -0.0,
+    "accuracy_wilson_lo": 0.9853290655432931,
+    "accuracy_wilson_hi": 1.0,
+    "macro_auc_ovr": 1.0,
+    "per_class": {
+      "bacterial_blight": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "support": 68,
+        "recall_wilson": [
+          0.9465286626814852,
+          1.0
+        ]
+      },
+      "curl_virus": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "support": 50,
+        "recall_wilson": [
+          0.9286523998213857,
+          0.9999999999999999
+        ]
+      },
+      "fussarium_wilt": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "support": 63,
+        "recall_wilson": [
+          0.9425287995566037,
+          1.0
+        ]
+      },
+      "healthy": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "support": 77,
+        "recall_wilson": [
+          0.952481574003549,
+          1.0
+        ]
+      }
+    },
+    "confusion_matrix": [
+      [
+        68,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        50,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        63,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        77
+      ]
+    ]
+  }
+}

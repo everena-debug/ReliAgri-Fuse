@@ -1,0 +1,59 @@
+{
+  "raw_records": 170928,
+  "raw_locations": 286,
+  "date_range": [
+    "2024-05-16",
+    "2026-10-13"
+  ],
+  "input_columns": [
+    "temperature_celsius",
+    "humidity",
+    "precip_mm",
+    "pressure_mb",
+    "wind_kph",
+    "cloud",
+    "uv_index",
+    "visibility_km",
+    "gust_kph",
+    "air_quality_PM2.5",
+    "air_quality_PM10"
+  ],
+  "log1p_columns": [
+    "precip_mm",
+    "air_quality_PM2.5",
+    "air_quality_PM10"
+  ],
+  "missing_values_raw": {
+    "temperature_celsius": 0,
+    "humidity": 0,
+    "precip_mm": 0,
+    "pressure_mb": 0,
+    "wind_kph": 0,
+    "cloud": 0,
+    "uv_index": 0,
+    "visibility_km": 0,
+    "gust_kph": 0,
+    "air_quality_PM2.5": 0,
+    "air_quality_PM10": 0
+  },
+  "location_days": 170511,
+  "locations_with_daily_series": 286,
+  "share_location_days_with_multiple_records": 0.002445590020585182,
+  "median_gap_days_between_location_days": 1.0,
+  "share_gaps_gt_1_day": 0.010973711264502865,
+  "window_L_days": 7,
+  "label_horizon_H_days": 3,
+  "n_windows": 158745,
+  "stress_thresholds": {
+    "heat_c": 35.0,
+    "cold_c": 12.0,
+    "heavy_precip_mm": 10.0
+  },
+  "daily_stress_prevalence": {
+    "heat": 0.0366,
+    "cold": 0.1635,
+    "wet": 0.0005,
+    "any": 0.2006
+  },
+  "window_stress_prevalence": 0.24757945132130146
+}

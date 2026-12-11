@@ -1,0 +1,15 @@
+{
+  "auroc_recon_error_vs_stress_label": 0.6982758620689655,
+  "auroc_recon_error_vs_forecaster_misclassification": 0.5141571075940177,
+  "spearman_recon_error_vs_forecaster_squared_error": 0.06126492009100062,
+  "forecaster_brier_by_pvalue_quintile(low->high typicality)": [
+    0.11429,
+    0.10341,
+    0.08669,
+    0.08399,
+    0.08975
+  ],
+  "auroc_detect_noisy_windows(sigma=1)": 0.9999806638725529,
+  "frac_pvalue_below_0.05_clean_test": 0.07302709069493522,
+  "interpretation": "reliability = in-distribution typicality of the weather window; it is NOT a crop-stress measure"
+}

@@ -1,0 +1,18 @@
+{
+  "python": "3.13.16",
+  "torch": "2.11.0+cu130",
+  "torchvision": "0.26.0+cu130",
+  "cuda": "13.0",
+  "gpu": "Tesla T4",
+  "numpy": "2.1.3",
+  "pandas": "2.3.3",
+  "sklearn": "1.6.1",
+  "soil_csv_md5": "5e743dd4cf49f84d23a904cd51c9b5b8",
+  "weather_csv_md5": "52b6f18bd2de5ed304112c839f6881f5",
+  "started": "2026-11-08 13:06:38",
+  "pytorch_tabnet": null,
+  "captum": "0.9.0",
+  "shap": "0.54.1",
+  "xgboost": "3.4.1",
+  "cv2": "4.14.0"
+}

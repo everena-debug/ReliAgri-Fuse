@@ -1,0 +1,18 @@
+{
+  "stress_logit": {
+    "n_windows": 512,
+    "baseline": "zeros (training mean)",
+    "n_steps": 64,
+    "method": "gausslegendre",
+    "abs_convergence_delta_median": 4.76837158203125e-07,
+    "abs_convergence_delta_p95": 1.3709068298339844e-06
+  },
+  "reconstruction_mse": {
+    "n_windows": 512,
+    "baseline": "zeros (training mean)",
+    "n_steps": 64,
+    "method": "gausslegendre",
+    "abs_convergence_delta_median": 1.4901161193847656e-08,
+    "abs_convergence_delta_p95": 5.960464477539063e-08
+  }
+}
