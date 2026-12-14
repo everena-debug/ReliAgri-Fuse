@@ -22,6 +22,7 @@ CPU in a few minutes from the files in `outputs/`. Retraining the branch models 
 | `outputs/splits/` | image split with duplicate group of every image, duplicate pairs (edges) and groups, five repeated image splits, soil split and scaler, climate window list with input and label dates and split labels, climate scaler |
 | `outputs/pools/` | unrounded calibrated branch outputs (validation / test, clean and corrupted): `p`, `p_raw`, `conf`, `cert`, `pval`, `y`, `id` |
 | `outputs/fusion_v2/` | scenario indices (`scenario_indices_{val,test}.csv`), fusion tables, stress tests, CHI per scenario, Shapley attributions, representative cases, alpha selection |
+| `outputs/RESULTS_SUMMARY.json` | branch-level metrics of the original reproducibility run; its `fusion` section (alpha = 0.01) is from the first revision and is superseded by `outputs/fusion_v2/` and `outputs/revision2/` (alpha = 0.005) |
 | `outputs/revision2/` | outputs of `scripts/revision2_tables.py` |
 | `outputs/revision2_kaggle/` | outputs of the revision-2 notebook (weather per-type labels, shift conditions, image comparison models) |
 | `outputs/metrics/` | branch-level tables (image, soil, climate), training histories, Grad-CAM plausibility |
