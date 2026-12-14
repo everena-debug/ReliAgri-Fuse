@@ -1710,7 +1710,7 @@
       "phi_climate": -0.558166190506602,
       "base_logit": 1.7704402990192591,
       "fused_logit": 6.857487013056818,
-      "decision_support": "[At risk] leaf symptoms consistent with 'curl_virus' (P=1.00) - confirm by field scouting before treatment; low-typicality input from image - re-acquire before acting"
+      "decision_support": "[At risk] leaf symptoms consistent with 'curl_virus' (P=1.00) - confirm by field scouting before treatment"
     },
     {
       "case": "soil_only",
@@ -1764,7 +1764,7 @@
       "phi_climate": -0.3505222117708994,
       "base_logit": 1.7704402990192591,
       "fused_logit": 16.11809555148467,
-      "decision_support": "[At risk] soil/agro-climatic profile not matched to cotton (P=1.00) - verify with a soil test; low-typicality input from soil - re-acquire before acting"
+      "decision_support": "[At risk] soil/agro-climatic profile not matched to cotton (P=1.00) - verify with a soil test"
     },
     {
       "case": "climate_only",
@@ -1872,7 +1872,7 @@
       "phi_climate": -0.14058469743403693,
       "base_logit": 1.7704402990192591,
       "fused_logit": 16.11809555148467,
-      "decision_support": "[Poor] leaf symptoms consistent with 'fussarium_wilt' (P=1.00) - confirm by field scouting before treatment; soil/agro-climatic profile not matched to cotton (P=1.00) - verify with a soil test; low-typicality input from climate - re-acquire before acting"
+      "decision_support": "[Poor] leaf symptoms consistent with 'fussarium_wilt' (P=1.00) - confirm by field scouting before treatment; soil/agro-climatic profile not matched to cotton (P=1.00) - verify with a soil test"
     }
   ]
 }
