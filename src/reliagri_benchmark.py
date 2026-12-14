@@ -30,7 +30,7 @@ DEFAULTS = dict(n_scenarios=20000, prevalence={"image": 0.5, "soil": 0.5, "clima
                 alpha_grid=(0.005, 0.01, 0.02, 0.05, 0.10, 0.20), cost_fn=5.0, cost_fp=1.0)
 
 
-def recommendation_flags(row: pd.Series, category: str) -> str:
+def recommendation_flags(row: pd.Series, category: str, alpha: float) -> str:
     """Decision-support flags (not prescriptions). Each flag names the branch
     that raised it so an agronomist can verify it (Reviewer 2, comment 6)."""
     flags = []
@@ -43,7 +43,7 @@ def recommendation_flags(row: pd.Series, category: str) -> str:
     if row["climate_p"] >= 0.5:
         flags.append(f"agro-climatic stress expected in the next days (P={row['climate_p']:.2f}) - "
                      "monitor weather advisories")
-    low = [m for m in rc.MODALITIES if row[f"{m}_pval"] < 0.05]
+    low = [m for m in rc.MODALITIES if row[f"{m}_pval"] < alpha]   # same level as the reliability gate
     if low:
         flags.append("low-typicality input from " + ", ".join(low) + " - re-acquire before acting")
     if not flags:
@@ -234,7 +234,7 @@ def run_benchmark(pools_val: Dict[str, pd.DataFrame], pools_test: Dict[str, pd.D
                       **{c: (row[c].item() if hasattr(row[c], "item") else row[c]) for c in dt.columns},
                       "fused_p_adverse": float(prop[i]), "CHI": float(chi_t[i]), "category": cat,
                       **{k: float(v) for k, v in phi.items()},
-                      "decision_support": recommendation_flags(row, cat)})
+                      "decision_support": recommendation_flags(row, cat, alpha)})
     pd.DataFrame(cases).to_csv(f"{out}/representative_cases.csv", index=False)
     R["cases"] = cases
 
